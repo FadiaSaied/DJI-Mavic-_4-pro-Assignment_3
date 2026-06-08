@@ -159,7 +159,8 @@ a {
 }
 
 #hero .content .image img {
-  max-width: 100%;
+  width: 100%;
+  display: block;
   border-radius: 15px;
 }
 
@@ -172,13 +173,13 @@ a {
   margin-top: 40px;
 }
 #hero .content .info .type span {
+  margin-right: 10px;
   background-color: #a684ff;
   color: white;
   border-radius: 15px;
   font-size: 14px;
   font-weight: 600;
   padding: 5px 15px;
-  margin-right: 10px;
 }
 
 #hero .content .info h1 {
@@ -241,9 +242,14 @@ a {
   border: none;
   border-radius: 40px;
   width: 100%;
-  margin-top: 20px;
+  margin-top: 15px;
   padding: 15px;
   cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
 }
 #hero .content .info .btn-cart,
 #hero .content .info .btn-wish {
@@ -252,37 +258,25 @@ a {
 
 #hero .content .info .btn-cart:hover,
 #hero .content .info .btn-wish:hover {
-  transform: scale(1.1);
+  transform: scale(1.03);
 }
 
-#hero .content .info .btn-cart {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
 #hero .content .info .btn-cart button {
   background-color: #8e51ff;
   color: white;
-  font-size: 18px;
   font-weight: 700;
-}
-
-#hero .content .info .btn-wish {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  text-align: center;
 }
 
 #hero .content .info .btn-wish button {
   color: #333333;
-  font-size: 18px;
   font-weight: 600;
   border: 2px solid #d1d5dc;
   background-color: white;
 }
 
 #hero .content .info .btn img {
-  max-width: 20px;
+  width: 20px;
 }
 
 #specifications {
@@ -749,7 +743,7 @@ a {
   transition: 0.3s;
 }
 #related .item:hover img {
-  transform: scale(1.1);
+  transform: scale(1.03);
 }
 #related .text {
   margin: 20px 0;
